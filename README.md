@@ -45,4 +45,3 @@ A task management dashboard inspired by Trello and Asana, built as a Single Page
 *   **Forms**: Implemented in `AddTask.jsx` and `AddProject.jsx`.
 
 ---
-*Built for the LaLaLand Group Assignment*
